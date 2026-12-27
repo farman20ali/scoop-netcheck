@@ -1,0 +1,30 @@
+{
+    "$schema": "https://raw.githubusercontent.com/lukesampson/scoop/master/schema.json",
+    "version": "3.0.1",
+    "description": "Comprehensive network connectivity checker (ping, TCP, UDP, HTTP, SSL, DNS, traceroute, MTR, port scan, WHOIS, Prometheus, alerting).",
+    "homepage": "https://github.com/farman20ali/netcheck",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/farman20ali/netcheck/releases/download/v3.0.1/netcheck.exe",
+            "hash": "sha256:58484f7e93f1660effeac2e001ad81bb3fd086600ef613fe36c07a721c4aed1b"
+        }
+    },
+    "bin": "netcheck.exe",
+    "shortcuts": [
+        [
+            "netcheck.exe",
+            "netcheck"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/farman20ali/netcheck"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/farman20ali/netcheck/releases/download/v$version/netcheck.exe"
+            }
+        }
+    }
+}
